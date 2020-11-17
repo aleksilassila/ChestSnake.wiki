@@ -4,7 +4,7 @@
 
 Move around using GUI buttons, or use hotkeys (1, 2, 3, 4 by default) on any of the GUI buttons. Hotkeys are mapped to following directions: 1 - left, 2 - up, 3 - right, 4 - down. Grow your snake and score by eating food. You will earn extra score based on how quickly you can get to the next food.
 
-## config.yml with comments:
+## config.yml with comments
 ``` yaml
 speed: 1.5                              # Ticks per second
 biggerDisplay: false                    # Make the display 6x9 instead of 3x9
