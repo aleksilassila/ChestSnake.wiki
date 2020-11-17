@@ -31,3 +31,9 @@ backgroundBlock: none                   # What block will be used to fill the ga
 | ---------------------------- | -------------------------- | -----   |  
 | `chestsnake.play`            | Play ChestSnake            | `true`  |  
 | `chestsnake.highscores.view` | View ChestSnake scoreboard | `true`  |  
+
+## Custom locales
+
+You can translate this plugin or edit the messages by creating custom `messages.properties` file in the plugin folder. You can find an example properties file [here](https://github.com/aleksilassila/ChestSnake/blob/main/src/messages.properties). All special unicode characters should be escaped, like all § (\u00a7) symbols in the default messages.properties locale file.
+
+If you have translated the plugin into another language, consider supporting the plugin by submitting the translation to me, so that I can add it as a language option for everyone.
